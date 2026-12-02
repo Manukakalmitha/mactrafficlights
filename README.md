@@ -26,6 +26,9 @@ The controls are:
 - Yellow: minimize
 - Green: maximize or restore
 
+  <img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/9b59c25f-b489-4783-982f-edc5f9405176" />
+
+
 ## Why this is not “embedded”
 
 True embedding would require DLL injection or subclassing other apps from inside their own process. That is not used here because it can trigger antivirus, break apps, fail on elevated windows, and become risky like the transformation packs this project avoids.
