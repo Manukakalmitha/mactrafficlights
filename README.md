@@ -42,6 +42,12 @@ The build uses the .NET Framework C# compiler already present on most Windows 11
 
 Windows SmartScreen can warn about `MacTrafficLights.exe` because it is a locally compiled unsigned personal executable. The complete source is included in `MacTrafficLights.cs`.
 
+**Compatibility:** Windows 11 is supported. Windows 10: `[works / not supported / untested, choose one]`.
+
+**Is it safe?** It doesn't modify `System32`, patch `uxtheme.dll`, touch Explorer or DWM, or inject DLLs into other apps. Exiting it removes all overlays immediately. See [Safety design](#safety-design) and [Uninstall](#uninstall).
+
+**Full guide and troubleshooting:** [How to get macOS traffic light buttons on Windows 11](https://www.manukakodithuwakku.com/observatory/macos-traffic-light-buttons-windows-11)
+
 ## Tray menu
 
 Right-click the tray icon, or right-click any traffic-light overlay, to:
