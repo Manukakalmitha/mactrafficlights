@@ -92,6 +92,17 @@ Exiting v4.0 immediately removes all overlays and exposes the original Windows c
 - If two windows overlap exactly over a control area, v4.0 hides the lower overlay to avoid floating buttons.
 - If MyDockFinder or another shell tool uses topmost windows aggressively, v4.0 tries to manage z-order safely but cannot become the system compositor.
 
+## Contributing
+
+Contributions are welcome: bug reports, fixes, docs and compatibility notes.
+
+1. Check [open issues](https://github.com/Manukakalmitha/mactrafficlights/issues) or open a new one.
+2. Fork the repo and create a branch (`fix/short-description`).
+3. Make your change in `MacTrafficLights.cs` and test it with `Build-and-Run.bat`.
+4. Open a pull request describing what changed and how you tested it.
+
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) first. This project stays in the "safe lane": no System32 changes, no DLL injection, no patching system files. PRs that need those won't be merged.
+
 ## Uninstall
 
 1. Right-click the tray icon and disable `Launch with Windows`.
